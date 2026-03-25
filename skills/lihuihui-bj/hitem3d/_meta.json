@@ -1,17 +1,6 @@
 {
-  "owner": "lihuihui-bj",
+  "ownerId": "s174g3yxt9mwrbyka9mykhrsfh83hpy8",
   "slug": "hitem3d",
-  "displayName": "Hitem3D",
-  "latest": {
-    "version": "0.2.0",
-    "publishedAt": 1774353468339,
-    "commit": "https://github.com/openclaw/skills/commit/63bb11502e279f737971e6e6f1034394f0b90a70"
-  },
-  "history": [
-    {
-      "version": "0.1.0",
-      "publishedAt": 1772898254472,
-      "commit": "https://github.com/openclaw/skills/commit/bbffcb71ce76debcc843ca8e4bf7908921512984"
-    }
-  ]
+  "version": "0.2.2",
+  "publishedAt": 1774355306698
 }
